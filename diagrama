@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net" modified="2025-11-17T03:00:00.000Z" agent="5.0 (Windows)" version="22.0.8" editor="diagramly" type="device">
+  <diagram name="Diagrama de Componentes" id="acmetrans-diagrama-componentes">
+    <mxGraphModel dx="1376" dy="768" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- COMPONENTE: Cliente Web -->
+        <mxCell id="clienteWeb" value="Cliente Web (Navegador)" style="shape=component;rounded=1;whiteSpace=wrap;html=1;" vertex="1">
+          <mxGeometry x="60" y="120" width="180" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- COMPONENTE: Django Framework -->
+        <mxCell id="django" value="Framework Django" style="shape=component;rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1">
+          <mxGeometry x="330" y="60" width="220" height="100" as="geometry"/>
+        </mxCell>
+
+        <!-- COMPONENTE: Aplicación gestionar -->
+        <mxCell id="gestion" value="Aplicación 'gestión'" style="shape=component;rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1">
+          <mxGeometry x="330" y="200" width="220" height="100" as="geometry"/>
+        </mxCell>
+
+        <!-- Subcomponentes internos -->
+        <mxCell id="views" value="Views.py" style="shape=rect;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1">
+          <mxGeometry x="620" y="60" width="140" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="models" value="Models.py" style="shape=rect;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1">
+          <mxGeometry x="620" y="140" width="140" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="templates" value="Templates HTML" style="shape=rect;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1">
+          <mxGeometry x="620" y="220" width="140" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="static" value="Static (CSS)" style="shape=rect;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1">
+          <mxGeometry x="620" y="300" width="140" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Base de datos -->
+        <mxCell id="db" value="Base de Datos (SQLite/MySQL)" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#ffe6e6;strokeColor=#cc6666;" vertex="1">
+          <mxGeometry x="330" y="350" width="220" height="100" as="geometry"/>
+        </mxCell>
+
+        <!-- Conexiones -->
+        <mxCell id="arrow1" edge="1" parent="1" source="clienteWeb" target="django" style="endArrow=block;strokeWidth=1.5;"/>
+        <mxCell id="arrow2" edge="1" parent="1" source="django" target="gestion" style="endArrow=block;strokeWidth=1.5;"/>
+        <mxCell id="arrow3" edge="1" parent="1" source="gestion" target="views" style="endArrow=block;strokeWidth=1.5;"/>
+        <mxCell id="arrow4" edge="1" parent="1" source="views" target="models" style="endArrow=block;strokeWidth=1.5;"/>
+        <mxCell id="arrow5" edge="1" parent="1" source="models" target="db" style="endArrow=block;strokeWidth=1.5;"/>
+        <mxCell id="arrow6" edge="1" parent="1" source="views" target="templates" style="endArrow=block;strokeWidth=1.5;"/>
+        <mxCell id="arrow7" edge="1" parent="1" source="templates" target="clienteWeb" style="endArrow=block;strokeWidth=1.5;"/>
+        <mxCell id="arrow8" edge="1" parent="1" source="templates" target="static" style="endArrow=block;strokeWidth=1.5;"/>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
